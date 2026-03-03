@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Consulta CEP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="card">
+
+      <h1>Consulta de CEP</h1>
+      <p class="texto-cep">Digite o CEP desejado</p>
+      <input id="cepInput" type="text" placeholder="Ex.: 23002400"/>
+      <div class="botoes">
+        <button class="btn-buscar" onclick="buscarCep()">Buscar</button>
+        <button class="btn-limpar" onclick="limparInput()">Limpar</button>
+      </div>
+      <div class="resultado">
+        <p><strong>CEP:</strong> <span id="cep"></span></p>
+        <p><strong>Logradouro:</strong> <span id="logradouro"></span></p>
+        <p><strong>Bairro:</strong> <span id="bairro"></span></p>
+        <p><strong>Cidade:</strong> <span id="cidade"></span></p>
+        <p><strong>Estado:</strong> <span id="estado"></span></p>
+      </div>
+
+    </div>
+  </div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
